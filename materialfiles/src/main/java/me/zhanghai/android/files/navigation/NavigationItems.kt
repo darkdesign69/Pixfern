@@ -33,6 +33,7 @@ import me.zhanghai.android.files.util.createIntent
 import me.zhanghai.android.files.util.isMounted
 import me.zhanghai.android.files.util.putArgs
 import me.zhanghai.android.files.util.supportsExternalStorageManager
+import me.zhanghai.android.files.apps.AppsActivity
 import me.zhanghai.android.files.util.valueCompat
 
 val navigationItems: List<NavigationItem?>
@@ -48,10 +49,15 @@ val navigationItems: List<NavigationItem?>
             }
             add(AddStorageItem())
             val standardDirectoryItems = standardDirectoryItems
-            if (standardDirectoryItems.isNotEmpty()) {
-                add(null)
-                addAll(standardDirectoryItems)
-            }
+            add(null)
+            addAll(standardDirectoryItems)
+            // Pixfern: Apps (installed / system / APK files) right under the standard directories
+            add(
+                IntentMenuItem(
+                    R.drawable.apps_icon_white_24dp, R.string.navigation_apps,
+                    AppsActivity::class.createIntent()
+                )
+            )
             val bookmarkDirectoryItems = bookmarkDirectoryItems
             if (bookmarkDirectoryItems.isNotEmpty()) {
                 add(null)

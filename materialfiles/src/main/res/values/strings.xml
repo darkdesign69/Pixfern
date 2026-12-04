@@ -806,4 +806,15 @@
 
     <string name="shortcut_downloads_title" translatable="false">@string/navigation_standard_directory_downloads</string>
     <string name="shortcut_ftp_server_title" translatable="false">@string/ftp_server_title</string>
+    <string name="navigation_apps">Apps</string>
+    <string name="apps_tab_installed">Installed apps</string>
+    <string name="apps_tab_system">System apps</string>
+    <string name="apps_tab_apks">App install files (APKs)</string>
+    <string name="apps_empty">Nothing here</string>
+    <string name="apps_more">More options</string>
+    <string name="apps_open">Open</string>
+    <string name="apps_info">App info</string>
+    <string name="apps_uninstall">Uninstall</string>
+    <string name="apps_install">Install</string>
+    <string name="apps_cannot_open">Can\'t open this</string>
 </resources>

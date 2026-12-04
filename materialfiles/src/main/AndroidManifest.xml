@@ -393,5 +393,10 @@
         <receiver android:name="me.zhanghai.android.files.filejob.FileJobReceiver" />
 
         <receiver android:name="me.zhanghai.android.files.ftpserver.FtpServerReceiver" />
+            <activity
+            android:name="me.zhanghai.android.files.apps.AppsActivity"
+            android:theme="@style/Theme.MaterialFiles"
+            android:label="@string/navigation_apps"
+            android:exported="false" />
     </application>
 </manifest>

@@ -1,0 +1,1 @@
+- fix8: Apps screen (installed/system/APKs) in the Files drawer under Pictures.
